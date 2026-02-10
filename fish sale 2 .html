@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Fresh Fish Shop | CKS Fish Market</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#e6f7ff;
+    text-align:center;
+}
+
+/* Header */
+header{
+    background:#0099cc;
+    color:white;
+    padding:20px;
+}
+
+/* Fish cards */
+.container{
+    padding:20px;
+}
+
+.fish-list{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.card{
+    background:white;
+    width:200px;
+    padding:10px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+.card img{
+    width:100%;
+    height:150px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.price{
+    color:#0099cc;
+    font-weight:bold;
+}
+
+/* Form */
+.form-box{
+    background:white;
+    width:320px;
+    margin:30px auto;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+input, button{
+    width:90%;
+    padding:10px;
+    margin:8px 0;
+}
+
+button{
+    background:#0099cc;
+    color:white;
+    border:none;
+}
+
+button:hover{
+    background:#0077aa;
+}
+
+/* WhatsApp */
+.whatsapp{
+    background:#25D366;
+    color:white;
+    padding:12px;
+    text-decoration:none;
+    display:inline-block;
+    border-radius:6px;
+    margin-top:10px;
+}
+
+/* Footer */
+footer{
+    background:#0099cc;
+    color:white;
+    padding:10px;
+    margin-top:30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🐟 Fresh Fish Shop</h1>
+<p>Fresh Fish Delivered Daily</p>
+<h3>📞 Call: 86675 41412</h3>
+<h4>தமிழில் ஆர்டர் செய்யலாம்</h4>
+</header>
+
+
+<div class="container">
+
+<h2>Available Fish / கிடைக்கும் மீன்கள்</h2>
+
+<div class="fish-list">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1604908177522-4329c0f3e08b">
+<h3>Seer Fish</h3>
+<p class="price">₹500/kg</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836">
+<h3>Prawns</h3>
+<p class="price">₹450/kg</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1612872087720-bb876e2e67d1">
+<h3>Crab</h3>
+<p class="price">₹600/kg</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1544943910-4c1dc44aab44">
+<h3>Sardine</h3>
+<p class="price">₹300/kg</p>
+</div>
+
+</div>
+
+
+<!-- ORDER FORM -->
+<div class="form-box">
+
+<h2>Order Now / ஆர்டர் செய்ய</h2>
+
+<form action="https://formsubmit.co/abhinav27032013@gmail.com" method="POST">
+
+<input type="text" name="name" placeholder="Your Name" required>
+
+<input type="tel" name="phone" placeholder="Phone Number" required>
+
+<input type="text" name="order" placeholder="Fish type & quantity" required>
+
+<button type="submit">Send Order</button>
+
+<input type="hidden" name="_subject" value="New Fish Order">
+<input type="hidden" name="_captcha" value="false">
+
+</form>
+
+<!-- WhatsApp button -->
+<a class="whatsapp" href="https://wa.me/918667541412" target="_blank">
+Order on WhatsApp
+</a>
+
+</div>
+
+
+<!-- Payment Section -->
+<div class="form-box">
+<h2>Online Payment (UPI)</h2>
+
+<p>Send payment to:</p>
+
+<h3>8667541412@upi</h3>
+
+<p>After payment, send screenshot on WhatsApp</p>
+</div>
+
+</div>
+
+
+<footer>
+© 2026 CKS Fresh Fish Shop | Home Delivery Available
+</footer>
+
+</body>
+</html>
